@@ -1,0 +1,266 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f9;
+}
+ 
+h1 {
+  text-align: center;
+  padding: 20px;
+  color: #2c3e50;
+}
+ 
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: #2c3e50;
+  padding: 10px;
+}
+ 
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+ 
+nav a:hover {
+  text-decoration: underline;
+}
+ 
+.container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+ 
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+ 
+input, select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+ 
+button {
+  background: #2c3e50;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+ 
+button:hover {
+  background: #34495e;
+}
+ 
+.result-card {
+  background: #ecf0f1;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 6px;
+}
+ 
+.success {
+  color: green;
+  font-weight: bold;
+}
+ 
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+/* Container */
+.search-container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+}
+ 
+/* Heading */
+.search-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+ 
+/* Form */
+.search-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+ 
+.search-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+ 
+/* Button */
+.btn {
+  background: #4f46e5;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+ 
+.btn:hover {
+  background: #4338ca;
+}
+ 
+/* Message */
+.msg {
+  text-align: center;
+  color: #e11d48;
+  margin-top: 10px;
+  font-weight: bold;
+}
+ 
+/* Vehicle List */
+.vehicle-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+ 
+.vehicle-card {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #f9fafb;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.05);
+}
+ 
+.vehicle-card h3 {
+  margin: 0 0 8px;
+  color: #111;
+}
+ 
+.vehicle-card p {
+  margin: 5px 0;
+  color: #555;
+}
+
+/* Bookings Container */
+.bookings-container {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+}
+ 
+.bookings-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+ 
+/* Message */
+.msg {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #2563eb;
+}
+ 
+/* Booking List */
+.booking-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+ 
+.booking-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafb;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.05);
+}
+ 
+.booking-info h3 {
+  margin: 0 0 5px;
+  color: #111;
+}
+ 
+.booking-info p {
+  margin: 3px 0;
+  color: #555;
+  font-size: 14px;
+}
+ 
+/* Cancel Button */
+.cancel-btn {
+  background: #dc2626;
+  padding: 8px 12px;
+}
+ 
+.cancel-btn:hover {
+  background: #b91c1c;
+}
+
+
+
+/* Popup overlay */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+ 
+/* Popup content box */
+.popup-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  max-width: 90%;
+}
+ 
+/* Buttons inside popup */
+.popup-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
